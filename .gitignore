@@ -1,0 +1,28 @@
+# --- Unity Gitignore Template ---
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ex]ternal/
+/[Mm]emoryCaptures/
+/[An]alysisCaptures/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# --- Arduino Gitignore Template ---
+/**/build/
+/**/bin/
+.ipynb_checkpoints
+*.local
